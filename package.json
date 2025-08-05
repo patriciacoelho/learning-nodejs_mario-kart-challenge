@@ -1,0 +1,20 @@
+{
+  "name": "learning-nodejs_mario-kart-challenge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patriciacoelho/learning-nodejs_mario-kart-challenge.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/patriciacoelho/learning-nodejs_mario-kart-challenge/issues"
+  },
+  "homepage": "https://github.com/patriciacoelho/learning-nodejs_mario-kart-challenge#readme"
+}
